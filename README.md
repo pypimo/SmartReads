@@ -72,14 +72,3 @@ This will launch an **interactive web UI** where you can enter book descriptions
 
 ## 🤝 Contributing
 Feel free to **fork** this repository, submit **pull requests**, and help improve the project! 🎉
-
-## 📜 License
-This project is licensed under the **MIT License**.
-
----
-
-## 👤 Author
-🔹 **Aymen Gabsi**  
-🔹 **GitHub:** [My Github Profile](https://github.com/AymenGabsi)  
-
-💡 *If you find this project useful, don't forget to give it a ⭐ on GitHub!* 🚀
